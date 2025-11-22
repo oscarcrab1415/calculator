@@ -1,0 +1,107 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Calculator Container */
+.calculator {
+    background: #2d2d2d;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.5);
+    width: 320px;
+}
+
+/* Display */
+.display {
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 48px;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    min-height: 80px;
+    word-wrap: break-word;
+    word-break: break-all;
+    overflow: hidden;
+}
+
+/* Button Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button Styles */
+.btn {
+    background: #4a4a4a;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 24px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background: #5a5a5a;
+    transform: scale(1.05);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Specific Button Styles */
+.clear,
+.delete {
+    background: #ff6b6b;
+}
+
+.clear:hover,
+.delete:hover {
+    background: #ff5252;
+}
+
+.operator {
+    background: #f39c12;
+}
+
+.operator:hover {
+    background: #e67e22;
+}
+
+.equals {
+    background: #27ae60;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background: #229954;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+.decimal {
+    background: #4a4a4a;
+}
